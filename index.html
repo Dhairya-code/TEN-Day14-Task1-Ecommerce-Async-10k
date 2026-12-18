@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NovaCart Global — 10,000-Record Async API Catalogue</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <div>
+        <h1>NovaCart Global Catalogue</h1>
+        <p class="subtitle">Async Fetch (Open-Meteo + Rick &amp; Morty API) • 10,000-Record Windowed Pipeline</p>
+      </div>
+      <div id="weather-badge" class="weather-badge" aria-live="polite">Loading weather...</div>
+    </div>
+  </header>
+
+  <main class="container main-content">
+    <section class="controls" aria-label="Search 10,000 Products">
+      <div class="control-group">
+        <label for="search-input">Filter 10,000 SKUs</label>
+        <input id="search-input" type="search" placeholder="Search by name, SKU, or category..." />
+      </div>
+      <button id="refresh-btn" type="button" class="btn-primary">Refresh Live APIs</button>
+    </section>
+
+    <p id="status-banner" class="status-banner" role="status" aria-live="polite"></p>
+    <section id="cards-grid" class="cards-grid" aria-label="Product Cards"></section>
+  </main>
+
+  <script type="module" src="src/main.js"></script>
+</body>
+</html>

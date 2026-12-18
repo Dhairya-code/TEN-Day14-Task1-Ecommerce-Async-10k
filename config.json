@@ -1,0 +1,9 @@
+{
+  "storeName": "NovaCart Global",
+  "port": 3015,
+  "weatherApiUrl": "https://api.open-meteo.com/v1/forecast?latitude=28.6139&longitude=77.2090&current_weather=true",
+  "catalogueApiUrl": "https://rickandmortyapi.com/api/character?page=1",
+  "totalRecords": 10000,
+  "maxVisible": 24,
+  "maxQueryLength": 100
+}
